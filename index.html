@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Solya Cat — $SOLYA</title>
-  <meta name="description" content="Solya is a cat getting tons of love on Reddit as a distinguished gentleman — the cat version of DOGE. $SOLYA on Solana." />
-  <meta property="og:title" content="Solya Cat — $SOLYA" />
-  <meta property="og:description" content="The distinguished gentleman of Reddit. The cat version of DOGE. Now on Solana." />
-  <meta property="og:image" content="logo.png" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:image" content="logo.png" />
+  <title>Neko Cat — $NEKO</title>
+  <meta name="description" content="Neko Cat is the tabby kitten on a gold coin — the cat version of DOGE. $NEKO on Solana." />
+  <meta property="og:title" content="Neko Cat — $NEKO" />
+  <meta property="og:description" content="The cat version of DOGE. A tabby kitten on a gold coin. Now on Solana." />
+  <meta property="og:image" content="banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="banner.png" />
   <link rel="icon" href="logo.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Teko:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -24,12 +24,13 @@
     <span class="coin-speck speck-3"></span>
     <span class="coin-speck speck-4"></span>
   </div>
+  <div class="paw-layer" id="paw-layer" aria-hidden="true"></div>
 
   <header class="site-header">
     <nav class="nav">
       <a href="#top" class="nav-brand">
-        <img src="logo.png" alt="Solya Cat logo" class="nav-logo" />
-        <span class="nav-title">Solya Cat</span>
+        <img src="logo.png" alt="Neko Cat logo" class="nav-logo" />
+        <span class="nav-title">Neko Cat</span>
       </a>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
@@ -38,10 +39,10 @@
         <li><a href="#chart">Chart</a></li>
         <li><a href="#buy">Buy</a></li>
         <li class="nav-socials">
-          <a href="https://t.me/solyacoin" data-telegram target="_blank" rel="noopener noreferrer" class="nav-social" aria-label="Telegram">
+          <a href="https://t.me/nekocatcoin" data-telegram target="_blank" rel="noopener noreferrer" class="nav-social" aria-label="Telegram">
             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
           </a>
-          <a href="https://x.com/solyacoin_x" data-twitter target="_blank" rel="noopener noreferrer" class="nav-social" aria-label="X / Twitter">
+          <a href="https://x.com/nekocoin_x" data-twitter target="_blank" rel="noopener noreferrer" class="nav-social" aria-label="X / Twitter">
             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
           </a>
         </li>
@@ -55,18 +56,22 @@
   <section class="hero" id="top">
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="hero-content">
-      <img src="logo.png" alt="Solya Cat" class="hero-logo" />
-      <p class="hero-kicker">The distinguished gentleman</p>
-      <h1 class="hero-title">Solya Cat</h1>
-      <p class="hero-ticker">$SOLYA</p>
-      <p class="hero-bio">An orange tabby taking Reddit by storm — crossed paws, direct gaze, the cat version of DOGE. Now on Solana.</p>
+      <img src="logo.png" alt="Neko Cat" class="hero-logo" />
+      <p class="hero-kicker">From Doge’s house</p>
+      <h1 class="hero-title">Neko Cat</h1>
+      <p class="hero-ticker">$NEKO</p>
+      <p class="hero-bio">
+        Kabosu Mama rescued a tiny tabby.<br />
+        They named it Neko — the cat version of DOGE.<br />
+        Now on Solana.
+      </p>
       <div class="hero-actions">
-        <a href="https://pump.fun/coin/8uoMGsd6HteJPjipyjetno6aDinpSc8P6fXxsM4pump" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-primary">Buy $SOLYA</a>
-        <a href="https://t.me/solyacoin" data-telegram target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+        <a href="https://pump.fun/coin/TBA" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-primary">Buy $NEKO</a>
+        <a href="https://t.me/nekocatcoin" data-telegram target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
           Telegram
         </a>
-        <a href="https://x.com/solyacoin_x" data-twitter target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+        <a href="https://x.com/nekocoin_x" data-twitter target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
           Follow
         </a>
@@ -76,8 +81,8 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>$SOLYA</span><span>•</span><span>Solya Cat</span><span>•</span><span>Distinguished Gentleman</span><span>•</span><span>Cat Doge</span><span>•</span><span>Reddit Famous</span><span>•</span><span>Solana</span><span>•</span>
-      <span>$SOLYA</span><span>•</span><span>Solya Cat</span><span>•</span><span>Distinguished Gentleman</span><span>•</span><span>Cat Doge</span><span>•</span><span>Reddit Famous</span><span>•</span><span>Solana</span><span>•</span>
+      <span>$NEKO</span><span>•</span><span>Neko Cat</span><span>•</span><span>Cat Doge</span><span>•</span><span>Gold Coin Kitten</span><span>•</span><span>Solana</span><span>•</span>
+      <span>$NEKO</span><span>•</span><span>Neko Cat</span><span>•</span><span>Cat Doge</span><span>•</span><span>Gold Coin Kitten</span><span>•</span><span>Solana</span><span>•</span>
     </div>
   </div>
 
@@ -86,20 +91,19 @@
       <div class="container">
         <div class="about-grid">
           <div class="about-visual">
-            <img src="logo.png" alt="Solya Cat coin" class="about-photo" />
+            <img src="logo.png" alt="Neko Cat coin" class="about-photo" />
           </div>
           <div class="about-copy">
-            <p class="section-label">Look at this distinguished gentleman</p>
-            <h2 class="section-title">Meet Solya</h2>
+            <p class="section-label">Meet the kitten</p>
+            <h2 class="section-title">Neko Cat</h2>
             <p class="section-text">
-              Solya is the orange tabby winning the internet as a <strong>distinguished gentleman</strong> —
-              paws crossed, gaze locked, posture that launched a thousand Reddit comments.
+              Neko is the kitten rescued by <strong>Kabosu Mama</strong> — the same family that gave the world Doge.
             </p>
             <p class="section-text">
-              The pose is unmistakable: the <strong>cat version of DOGE</strong>. Same energy as Kabosu, ginger edition.
-              Now the gentleman lands on <strong>Solana</strong> as <strong>Solya Cat</strong> — ticker <strong>$SOLYA</strong>.
+              They named it Neko. Same gold-coin energy as Kabosu, feline edition.
+              Now on <strong>Solana</strong> as <strong>Neko Cat</strong> — ticker <strong>$NEKO</strong>.
             </p>
-            <a class="story-link" href="#origin">See the post that started it →</a>
+            <a class="story-link" href="#origin">See the posts that started it →</a>
           </div>
         </div>
       </div>
@@ -108,44 +112,84 @@
     <section class="section origin" id="origin">
       <div class="container">
         <p class="section-label center">The origin</p>
-        <h2 class="section-title center">Is this not the cat version of DOGE?</h2>
+        <h2 class="section-title center">They named it</h2>
         <p class="origin-lead">
-          Solya is getting tons of love on Reddit as a distinguished gentleman — and the pose is pure Doge.
+          First the kitten. Then the name.
         </p>
-        <div class="tweet-stage">
-          <div class="tweet-stage-bar">
-            <span class="tweet-stage-dot"></span>
-            <span class="tweet-stage-label">Posted on X</span>
-            <a class="tweet-stage-link" href="https://x.com/abrawlerj/status/2090211197576429622" target="_blank" rel="noopener noreferrer">Open →</a>
+
+        <div class="origin-story">
+          <p class="origin-step">01 · The kitten</p>
+          <div class="embed-stage" data-embed="ig">
+            <div class="embed-stage-bar">
+              <span class="embed-stage-dot ig"></span>
+              <span class="embed-stage-label">Instagram</span>
+              <a class="embed-stage-link" href="https://www.instagram.com/p/DcQx8KSCWb3/" target="_blank" rel="noopener noreferrer">Open →</a>
+            </div>
+            <article class="social-card ig-card">
+              <header class="social-card-head">
+                <div class="social-card-avatar ig" aria-hidden="true">k</div>
+                <div class="social-card-who">
+                  <strong>kabosumama</strong>
+                  <span>@kabosumama</span>
+                </div>
+                <svg class="social-card-logo" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                  <path fill="currentColor" d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm10 1.7H7A2.3 2.3 0 0 0 4.7 7v10A2.3 2.3 0 0 0 7 19.3h10A2.3 2.3 0 0 0 19.3 17V7A2.3 2.3 0 0 0 17 4.7zM12 8.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 1.6A2.2 2.2 0 1 0 14.2 12 2.2 2.2 0 0 0 12 9.8zM17.35 7.1a.95.95 0 1 1-.95.95.95.95 0 0 1 .95-.95z"/>
+                </svg>
+              </header>
+              <p class="social-card-body">
+                ちび猫さん、今日病院へ行ってきました🐱💕 保護した時はわずか300gだった体重が、なんと700gに‼️
+              </p>
+              <p class="social-card-meta">The rescued kitten from Doge’s house</p>
+              <a class="social-card-cta" href="https://www.instagram.com/p/DcQx8KSCWb3/" target="_blank" rel="noopener noreferrer">
+                View post on Instagram
+              </a>
+            </article>
+            <div class="embed-frame ig-embed" id="ig-embed">
+              <blockquote
+                class="instagram-media"
+                data-instgrm-permalink="https://www.instagram.com/p/DcQx8KSCWb3/?utm_source=ig_embed"
+                data-instgrm-version="14"
+              >
+                <a href="https://www.instagram.com/p/DcQx8KSCWb3/" target="_blank" rel="noopener noreferrer">View this post on Instagram</a>
+              </blockquote>
+            </div>
           </div>
-          <article class="x-card">
-            <header class="x-card-head">
-              <div class="x-card-avatar" aria-hidden="true">a</div>
-              <div class="x-card-who">
-                <strong>abrawlerj</strong>
-                <span>@abrawlerj</span>
-              </div>
-              <svg class="x-card-logo" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
-                <path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-              </svg>
-            </header>
-            <p class="x-card-body">
-              Is this not the cat version of DOGE?<br /><br />
-              Solya is a cat getting tons of Love on Reddit for being a distinguished gentleman, but he literally resembles the DOGE pose
-            </p>
-            <p class="x-card-meta">
-              <time datetime="2026-08-19">10:55 PM · Aug 19, 2026</time>
-            </p>
-            <a class="x-card-cta" href="https://x.com/abrawlerj/status/2090211197576429622" target="_blank" rel="noopener noreferrer">
-              View post on X
-            </a>
-          </article>
-          <div class="tweet-embed" id="tweet-embed">
-            <blockquote class="twitter-tweet" data-dnt="true" data-theme="light" data-conversation="none" data-align="center">
-              <p lang="en" dir="ltr">Is this not the cat version of DOGE?<br><br>Solya is a cat getting tons of Love on Reddit for being a distinguished gentleman, but he literally resembles the DOGE pose</p>
-              &mdash; abrawlerj (@abrawlerj)
-              <a href="https://twitter.com/abrawlerj/status/2090211197576429622?ref_src=twsrc%5Etfw">August 19, 2026</a>
-            </blockquote>
+
+          <div class="origin-connector" aria-hidden="true"><span></span></div>
+
+          <p class="origin-step">02 · The name</p>
+          <div class="embed-stage" data-embed="x">
+            <div class="embed-stage-bar">
+              <span class="embed-stage-dot x"></span>
+              <span class="embed-stage-label">Posted on X</span>
+              <a class="embed-stage-link" href="https://x.com/spongeyxbt/status/2090418362585158066" target="_blank" rel="noopener noreferrer">Open →</a>
+            </div>
+            <article class="social-card x-card">
+              <header class="social-card-head">
+                <div class="social-card-avatar x" aria-hidden="true">S</div>
+                <div class="social-card-who">
+                  <strong>Spongey</strong>
+                  <span>@spongeyxbt</span>
+                </div>
+                <svg class="social-card-logo" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                  <path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+              </header>
+              <p class="social-card-body">they named it</p>
+              <p class="social-card-meta">
+                <time datetime="2026-08-20T12:39:00">12:39 PM · Aug 20, 2026</time>
+              </p>
+              <a class="social-card-cta" href="https://x.com/spongeyxbt/status/2090418362585158066" target="_blank" rel="noopener noreferrer">
+                View post on X
+              </a>
+            </article>
+            <div class="embed-frame tweet-embed" id="tweet-embed">
+              <blockquote class="twitter-tweet" data-dnt="true" data-theme="light" data-conversation="none" data-align="center">
+                <p lang="en" dir="ltr">they named it</p>
+                &mdash; Spongey (@spongeyxbt)
+                <a href="https://twitter.com/spongeyxbt/status/2090418362585158066?ref_src=twsrc%5Etfw">August 20, 2026</a>
+              </blockquote>
+            </div>
           </div>
         </div>
       </div>
@@ -154,9 +198,9 @@
     <section class="section contract" id="contract">
       <div class="container">
         <p class="section-label center">Contract Address</p>
-        <h2 class="section-title center">$SOLYA CA</h2>
+        <h2 class="section-title center">$NEKO CA</h2>
         <div class="ca-box">
-          <code id="ca-display" class="ca-address">8uoMGsd6HteJPjipyjetno6aDinpSc8P6fXxsM4pump</code>
+          <code id="ca-display" class="ca-address">TBA</code>
           <button id="copy-ca" class="btn btn-copy" type="button" title="Copy address">
             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
             <span>Copy</span>
@@ -174,7 +218,7 @@
           <iframe
             id="dexscreener-embed"
             class="dexscreener-embed"
-            title="DexScreener $SOLYA Chart"
+            title="DexScreener $NEKO Chart"
             allow="clipboard-write"
             loading="lazy"
           ></iframe>
@@ -184,7 +228,7 @@
             <p>DexScreener drops when the CA is live.</p>
           </div>
         </div>
-        <a id="dexscreener-link" href="https://dexscreener.com/solana/8uoMGsd6HteJPjipyjetno6aDinpSc8P6fXxsM4pump" target="_blank" rel="noopener noreferrer" class="chart-link">
+        <a id="dexscreener-link" href="https://dexscreener.com/solana/TBA" target="_blank" rel="noopener noreferrer" class="chart-link">
           Open full chart on DexScreener →
         </a>
       </div>
@@ -193,7 +237,7 @@
     <section class="section buy" id="buy">
       <div class="container">
         <p class="section-label center">How to buy</p>
-        <h2 class="section-title center">Join the gentleman — <span class="accent">$SOLYA</span></h2>
+        <h2 class="section-title center">Join the litter — <span class="accent">$NEKO</span></h2>
         <div class="steps">
           <article class="step">
             <span class="step-num">01</span>
@@ -203,23 +247,23 @@
           <article class="step">
             <span class="step-num">02</span>
             <h3>Open pump.fun</h3>
-            <p>Visit the official $SOLYA page and connect your wallet.</p>
+            <p>Visit the official $NEKO page and connect your wallet.</p>
           </article>
           <article class="step">
             <span class="step-num">03</span>
             <h3>Swap SOL</h3>
-            <p>Buy $SOLYA and double-check the CA matches this site.</p>
+            <p>Buy $NEKO and double-check the CA matches this site.</p>
           </article>
           <article class="step">
             <span class="step-num">04</span>
-            <h3>Stay distinguished</h3>
-            <p>Follow on X, join Telegram, and share the gentleman.</p>
+            <h3>Stay feline</h3>
+            <p>Follow on X, join Telegram, and share the kitten.</p>
           </article>
         </div>
         <div class="buy-cta">
-          <a href="https://pump.fun/coin/8uoMGsd6HteJPjipyjetno6aDinpSc8P6fXxsM4pump" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">Buy on pump.fun</a>
-          <a href="https://t.me/solyacoin" data-telegram target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">Telegram</a>
-          <a href="https://x.com/solyacoin_x" data-twitter target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">X / Twitter</a>
+          <a href="https://pump.fun/coin/TBA" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">Buy on pump.fun</a>
+          <a href="https://t.me/nekocatcoin" data-telegram target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">Telegram</a>
+          <a href="https://x.com/nekocoin_x" data-twitter target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">X / Twitter</a>
         </div>
       </div>
     </section>
@@ -230,22 +274,23 @@
       <div class="footer-brand">
         <img src="logo.png" alt="" class="footer-logo" />
         <div>
-          <strong>Solya Cat</strong>
-          <span>$SOLYA on Solana</span>
+          <strong>Neko Cat</strong>
+          <span>$NEKO on Solana</span>
         </div>
       </div>
       <div class="footer-links">
-        <a href="https://t.me/solyacoin" data-telegram target="_blank" rel="noopener noreferrer">Telegram</a>
-        <a href="https://x.com/solyacoin_x" data-twitter target="_blank" rel="noopener noreferrer">X</a>
-        <a href="https://x.com/abrawlerj/status/2090211197576429622" target="_blank" rel="noopener noreferrer">Origin</a>
+        <a href="https://t.me/nekocatcoin" data-telegram target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://x.com/nekocoin_x" data-twitter target="_blank" rel="noopener noreferrer">X</a>
+        <a href="#origin">Origin</a>
       </div>
       <p class="footer-disclaimer">
-        $SOLYA is a meme token with no intrinsic value or expectation of financial return. Not financial advice. DYOR.
+        $NEKO is a meme token with no intrinsic value or expectation of financial return. Not financial advice. DYOR.
       </p>
     </div>
   </footer>
 
   <script src="script.js"></script>
   <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+  <script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>

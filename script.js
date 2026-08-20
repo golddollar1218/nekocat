@@ -1,9 +1,9 @@
 const CONFIG = {
-  tokenAddress: "8uoMGsd6HteJPjipyjetno6aDinpSc8P6fXxsM4pump",
+  tokenAddress: "TBA",
   dexScreenerPair: "",
   pumpFunUrl: "",
-  twitter: "https://x.com/solyacoin_x",
-  telegram: "https://t.me/solyacoin",
+  twitter: "https://x.com/nekocoin_x",
+  telegram: "https://t.me/nekocatcoin",
 };
 
 function isCaLive() {
@@ -138,30 +138,133 @@ function initSocialLinks() {
   });
 }
 
-function initTweetEmbed() {
-  const stage = document.querySelector(".tweet-stage");
-  const embed = document.getElementById("tweet-embed");
-  if (!stage || !embed) return;
+function initEmbeds() {
+  document.querySelectorAll(".embed-stage").forEach((stage) => {
+    const frame = stage.querySelector(".embed-frame");
+    if (!frame) return;
 
-  const markEmbedded = () => {
-    if (embed.querySelector("iframe, twitter-widget")) {
-      stage.classList.add("is-embedded");
-      return true;
-    }
-    return false;
-  };
+    const markEmbedded = () => {
+      if (frame.querySelector("iframe, twitter-widget")) {
+        stage.classList.add("is-embedded");
+        return true;
+      }
+      return false;
+    };
+
+    const observer = new MutationObserver(() => {
+      if (markEmbedded()) observer.disconnect();
+    });
+    observer.observe(frame, { childList: true, subtree: true });
+    markEmbedded();
+  });
 
   if (window.twttr && window.twttr.ready) {
     window.twttr.ready((twttr) => {
-      twttr.events.bind("rendered", markEmbedded);
+      twttr.events.bind("rendered", () => {
+        document.querySelector("[data-embed='x']")?.classList.add("is-embedded");
+      });
     });
   }
 
-  const observer = new MutationObserver(() => {
-    if (markEmbedded()) observer.disconnect();
+  if (window.instgrm && window.instgrm.Embeds) {
+    window.instgrm.Embeds.process();
+  }
+
+  window.addEventListener("load", () => {
+    if (window.instgrm && window.instgrm.Embeds) {
+      window.instgrm.Embeds.process();
+    }
   });
-  observer.observe(embed, { childList: true, subtree: true });
-  markEmbedded();
+}
+
+function initPaws() {
+  const layer = document.getElementById("paw-layer");
+  if (!layer || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const pawSvg = `
+    <svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">
+      <ellipse cx="50" cy="70" rx="23" ry="18"/>
+      <ellipse cx="20" cy="38" rx="11" ry="14" transform="rotate(-20 20 38)"/>
+      <ellipse cx="39" cy="22" rx="11" ry="14" transform="rotate(-7 39 22)"/>
+      <ellipse cx="61" cy="22" rx="11" ry="14" transform="rotate(7 61 22)"/>
+      <ellipse cx="80" cy="38" rx="11" ry="14" transform="rotate(20 80 38)"/>
+    </svg>
+  `;
+
+  const stamp = (clientX, clientY, options = {}) => {
+    const el = document.createElement("span");
+    el.className = "paw-stamp" + (options.walk ? " is-walk" : "");
+    el.style.setProperty("--x", `${clientX}px`);
+    el.style.setProperty("--y", `${clientY}px`);
+    el.style.setProperty("--rot", `${options.rot ?? (Math.random() * 50 - 25)}deg`);
+    el.style.setProperty("--paw-size", `${options.size ?? 42}px`);
+    el.style.setProperty("--paw-life", `${options.life ?? 1.4}s`);
+    el.innerHTML = pawSvg;
+    layer.appendChild(el);
+    window.setTimeout(() => el.remove(), (options.life ?? 1.4) * 1000 + 80);
+  };
+
+  document.addEventListener("pointerdown", (event) => {
+    if (event.target.closest("a, button, input, textarea, iframe, .embed-stage, .nav-toggle")) return;
+    stamp(event.clientX, event.clientY, {
+      size: 40 + Math.random() * 14,
+      rot: Math.random() * 70 - 35,
+    });
+  });
+
+  let lastX = 0;
+  let lastY = 0;
+  let leftStep = true;
+  document.addEventListener("pointermove", (event) => {
+    const dx = event.clientX - lastX;
+    const dy = event.clientY - lastY;
+    if (dx * dx + dy * dy < 7800) return;
+
+    const angle = Math.atan2(dy, dx);
+    const side = leftStep ? -1 : 1;
+    const offset = 11;
+    stamp(
+      event.clientX + Math.cos(angle + Math.PI / 2) * offset * side,
+      event.clientY + Math.sin(angle + Math.PI / 2) * offset * side,
+      {
+        walk: true,
+        size: 28 + Math.random() * 8,
+        rot: (angle * 180) / Math.PI + 90,
+        life: 1.15,
+      }
+    );
+    leftStep = !leftStep;
+    lastX = event.clientX;
+    lastY = event.clientY;
+  });
+
+  const walkAcross = () => {
+    const fromLeft = Math.random() > 0.5;
+    const y = 120 + Math.random() * (window.innerHeight - 220);
+    const startX = fromLeft ? -40 : window.innerWidth + 40;
+    const endX = fromLeft ? window.innerWidth + 40 : -40;
+    const steps = 9 + Math.floor(Math.random() * 4);
+    const angle = Math.atan2(0, endX - startX);
+    const rot = (angle * 180) / Math.PI + 90;
+
+    for (let i = 0; i < steps; i += 1) {
+      window.setTimeout(() => {
+        const t = i / (steps - 1);
+        const x = startX + (endX - startX) * t;
+        const bob = Math.sin(i * 0.9) * 10;
+        const side = i % 2 === 0 ? -12 : 12;
+        stamp(x, y + bob + side * 0.35, {
+          walk: true,
+          size: 30 + (i % 2) * 4,
+          rot: rot + (i % 2 === 0 ? -8 : 8),
+          life: 1.8,
+        });
+      }, i * 220);
+    }
+  };
+
+  window.setTimeout(walkAcross, 900);
+  window.setInterval(walkAcross, 7000);
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -169,5 +272,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initChart();
   initNav();
   initSocialLinks();
-  initTweetEmbed();
+  initEmbeds();
+  initPaws();
 });
