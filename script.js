@@ -2,8 +2,8 @@ const CONFIG = {
   tokenAddress: "TBA",
   dexScreenerPair: "",
   pumpFunUrl: "",
-  twitter: "https://x.com/nekocoin_x",
-  telegram: "https://t.me/nekocatcoin",
+  twitter: "https://x.com/nekocatsol_x",
+  telegram: "https://t.me/nekocatsol_group",
 };
 
 function isCaLive() {
@@ -205,7 +205,7 @@ function initPaws() {
   };
 
   document.addEventListener("pointerdown", (event) => {
-    if (event.target.closest("a, button, input, textarea, iframe, .embed-stage, .nav-toggle")) return;
+    if (event.target.closest("a, button, input, textarea, iframe, .embed-stage, .nav-toggle, .rail")) return;
     stamp(event.clientX, event.clientY, {
       size: 40 + Math.random() * 14,
       rot: Math.random() * 70 - 35,
