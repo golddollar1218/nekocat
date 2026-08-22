@@ -1,5 +1,5 @@
 const CONFIG = {
-  tokenAddress: "5Eq2WQs8D9oz3qH8R4AaeAftafM1wLEgJ1bM98bXpump",
+  tokenAddress: "TBA",
   dexScreenerPair: "",
   pumpFunUrl: "",
   twitter: "https://x.com/nekocatsol_x",
