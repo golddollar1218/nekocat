@@ -560,9 +560,35 @@ blockquote.twitter-tweet { display: none; }
   font-size: clamp(2.6rem, 6vw, 4.4rem);
 }
 
+.wide-reel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4rem;
+  margin: 0 4vw 1.6rem;
+}
+
+.wide-print {
+  margin: 0;
+  background: var(--print);
+  padding: 0.55rem 0.55rem 1.5rem;
+  box-shadow: 8px 16px 30px rgba(0, 0, 0, 0.35);
+}
+
+.wide-print img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #111;
+}
+
+.wide-print.tilt-left { transform: rotate(-2.5deg); }
+.wide-print.tilt-right { transform: rotate(2.8deg); }
+
+.wide-print:hover { transform: rotate(0deg); transition: transform 0.2s ease; }
+
 .desk-surface {
   position: relative;
-  min-height: 920px;
+  min-height: 1480px;
   margin: 0 2vw 0 2vw;
   overflow: hidden;
   background:
@@ -629,6 +655,15 @@ blockquote.twitter-tweet { display: none; }
 .print-e { top: 42%; right: 6%; width: 34%; transform: rotate(-6deg); z-index: 2; }
 .print-e img { aspect-ratio: 16 / 9; }
 .print-f { bottom: 10%; right: 28%; width: 22%; transform: rotate(-16deg); z-index: 4; }
+.print-g { top: 4%; left: 30%; width: 16%; transform: rotate(14deg); z-index: 6; }
+.print-h { top: 28%; left: 2%; width: 17%; transform: rotate(-18deg); z-index: 5; }
+.print-i { bottom: 4%; left: 36%; width: 20%; transform: rotate(11deg); z-index: 5; }
+.print-j { top: 58%; left: 22%; width: 15%; transform: rotate(-9deg); z-index: 6; }
+.print-k { bottom: 22%; right: 2%; width: 18%; transform: rotate(15deg); z-index: 6; }
+.print-l { top: 68%; left: 4%; width: 30%; transform: rotate(-5deg); z-index: 7; }
+.print-m { top: 72%; right: 8%; width: 32%; transform: rotate(6deg); z-index: 7; }
+.print-l img,
+.print-m img { aspect-ratio: 16 / 9; }
 
 .print:hover {
   z-index: 8;
@@ -851,5 +886,15 @@ blockquote.twitter-tweet { display: none; }
   .print-d { transform: rotate(6deg); }
   .print-e { transform: rotate(-5deg); width: min(90%, 420px) !important; }
   .print-f { transform: rotate(10deg); }
+  .print-g { transform: rotate(-11deg); }
+  .print-h { transform: rotate(8deg); }
+  .print-i { transform: rotate(-6deg); }
+  .print-j { transform: rotate(13deg); }
+  .print-k { transform: rotate(-14deg); }
+  .print-l,
+  .print-m { transform: rotate(-3deg); width: min(92%, 480px) !important; }
+  .wide-reel { grid-template-columns: 1fr; margin: 0 5vw 1.4rem; }
+  .wide-print.tilt-left,
+  .wide-print.tilt-right { transform: none; }
   .footer { justify-items: start; }
 }
